@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title">
+  <title id="title">No recipe image yet</title>
+  <rect width="640" height="480" fill="#f5eee5"/>
+  <circle cx="320" cy="205" r="72" fill="#ead8c5"/>
+  <path d="M274 181h76v38a30 30 0 0 1-30 30h-16a30 30 0 0 1-30-30v-38Zm76 10h14a18 18 0 0 1 0 36h-14" fill="none" stroke="#795b43" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+  <path d="M293 166c-6-9 4-11 0-20m27 20c-6-9 4-11 0-20m27 20c-6-9 4-11 0-20" fill="none" stroke="#a77c59" stroke-linecap="round" stroke-width="6"/>
+  <path d="M278 259h83" stroke="#c8aa8d" stroke-linecap="round" stroke-width="7"/>
+  <text x="320" y="321" fill="#795b43" font-family="Arial, sans-serif" font-size="24" text-anchor="middle">No image yet</text>
+</svg>

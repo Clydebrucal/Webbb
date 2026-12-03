@@ -1,0 +1,885 @@
+/* Dark-theme overrides and theme toggle states. */
+@media screen {
+  .theme-toggle {
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 1px solid #e5d8ca;
+    border-radius: 12px;
+    background: #fffdf9;
+    color: #6f4e37;
+    cursor: pointer;
+    transition:
+      background 0.18s ease,
+      border-color 0.18s ease,
+      transform 0.18s ease;
+  }
+
+  html[data-theme='dark'] .sales-empty-dashboard,
+  html[data-theme='dark'] .sales-chart-empty,
+  html[data-theme='dark'] .sales-top-sellers,
+  html[data-theme='dark'] .sales-filter-bar .beanstack-date-range-presets {
+    background: #29231e !important;
+    border-color: #40372f !important;
+    color: #d7cabe !important;
+  }
+
+  .theme-toggle:hover,
+  .theme-toggle:focus-visible {
+    background: #f4eadf;
+    border-color: #b99576;
+    outline: 2px solid rgba(112, 72, 47, 0.18);
+    outline-offset: 2px;
+  }
+
+  .theme-toggle svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  html[data-theme='dark'] {
+    color-scheme: dark;
+    --espresso: #211912;
+    --espresso-2: #3a2a1e;
+    --roast: #c69b75;
+    --caramel: #d3a77c;
+    --cream: #171411;
+    --paper: #211d19;
+    --line: #40372f;
+    --ink: #f1e9e1;
+    --muted: #b7aaa0;
+    --green: #83b492;
+    --green-bg: #263b2d;
+    --red: #e48e82;
+    --red-bg: #482a27;
+    --amber: #e0b56e;
+    --amber-bg: #44351f;
+    --shadow: 0 10px 28px rgba(0, 0, 0, 0.24);
+    --card-bg: #211d19;
+    --text-color: #f1e9e1;
+    --border-color: #40372f;
+  }
+
+  html[data-theme='dark'] body {
+    background: #171411 !important;
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .main-area,
+  html[data-theme='dark'] .app-shell .main-area {
+    background: #171411 !important;
+  }
+
+  html[data-theme='dark'] .sidebar {
+    background:
+      radial-gradient(ellipse at 15% 100%, rgba(166, 120, 83, 0.12), transparent 38%), #1a1511 !important;
+    border-right: 1px solid #342a22;
+  }
+
+  html[data-theme='dark'] .topbar {
+    background: rgba(33, 29, 25, 0.92) !important;
+    border-color: #40372f !important;
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .menu-toggle,
+  html[data-theme='dark'] .breadcrumbs,
+  html[data-theme='dark'] .topbar-greeting {
+    color: #d0c3b8 !important;
+  }
+
+  html[data-theme='dark'] .breadcrumbs span {
+    color: #b7aaa0 !important;
+  }
+
+  html[data-theme='dark'] .app-shell .page-content .panel,
+  html[data-theme='dark'] .app-shell .page-content .table-panel,
+  html[data-theme='dark'] .stat-card,
+  html[data-theme='dark'] .quick-stat,
+  html[data-theme='dark'] .recipe-library,
+  html[data-theme='dark'] .recipe-card,
+  html[data-theme='dark'] .recipe-overview-card,
+  html[data-theme='dark'] .recipe-editor-modal,
+  html[data-theme='dark'] .recipe-view-modal,
+  html[data-theme='dark'] .recipe-summary-modal,
+  html[data-theme='dark'] .recipe-category-manager-modal,
+  html[data-theme='dark'] .recipe-crop-modal,
+  html[data-theme='dark'] .staff-recipe-modal,
+  html[data-theme='dark'] .sales-kpi-card,
+  html[data-theme='dark'] .sales-panel,
+  html[data-theme='dark'] .daily-checklist,
+  html[data-theme='dark'] .dashboard-movement-metric,
+  html[data-theme='dark'] .dashboard-metric-card,
+  html[data-theme='dark'] .notification-modal-card,
+  html[data-theme='dark'] .recipe-modal-card,
+  html[data-theme='dark'] .modal-card,
+  html[data-theme='dark'] .account-page-modal-card,
+  html[data-theme='dark'] .top-user-dropdown {
+    background-color: #211d19 !important;
+    border-color: #40372f !important;
+    color: #f1e9e1 !important;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+  }
+
+  html[data-theme='dark'] .page-heading h1,
+  html[data-theme='dark'] .report-overview-heading h2,
+  html[data-theme='dark'] .report-section-heading h2,
+  html[data-theme='dark'] .panel-heading h2,
+  html[data-theme='dark'] .sales-panel-heading h2,
+  html[data-theme='dark'] .table-toolbar h2,
+  html[data-theme='dark'] .modal-heading h2,
+  html[data-theme='dark'] .app-shell .page-content td strong,
+  html[data-theme='dark'] .ingredient-stock-cell > strong,
+  html[data-theme='dark'] .ingredient-category-trigger strong,
+  html[data-theme='dark'] .ingredient-history-trigger,
+  html[data-theme='dark'] .ingredient-summary-card:not(.active),
+  html[data-theme='dark'] .dashboard-attention-name strong,
+  html[data-theme='dark'] .dashboard-stock-detail strong,
+  html[data-theme='dark'] .sales-kpi-card > strong,
+  html[data-theme='dark'] .sales-empty-dashboard h2,
+  html[data-theme='dark'] .sales-category-legend li,
+  html[data-theme='dark'] .sales-category-legend li strong,
+  html[data-theme='dark'] .sales-category-name,
+  html[data-theme='dark'] .sales-category-metrics small,
+  html[data-theme='dark'] .dashboard-activity-list .activity-item-copy > strong,
+  html[data-theme='dark'] .admin-dashboard-section-heading h2,
+  html[data-theme='dark'] .dashboard-summary-tools > small strong,
+  html[data-theme='dark'] .dashboard-summary-section .dashboard-metric-copy strong,
+  html[data-theme='dark'] .dashboard-top-seller-copy strong,
+  html[data-theme='dark'] .dashboard-top-seller-sales,
+  html[data-theme='dark'] .recipe-visual-card .recipe-card-visual-copy strong,
+  html[data-theme='dark'] .top-user-dropdown-identity strong,
+  html[data-theme='dark'] .notification-item h3 {
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .page-heading p,
+  html[data-theme='dark'] .report-overview-heading p,
+  html[data-theme='dark'] .report-section-heading p,
+  html[data-theme='dark'] .sales-panel-heading p,
+  html[data-theme='dark'] .panel-heading p,
+  html[data-theme='dark'] .muted,
+  html[data-theme='dark'] .top-user-trigger small,
+  html[data-theme='dark'] .top-user-dropdown-identity small,
+  html[data-theme='dark'] .dashboard-summary-tools > small,
+  html[data-theme='dark'] .dashboard-summary-section .dashboard-metric-copy > span,
+  html[data-theme='dark'] .dashboard-summary-section .dashboard-metric-copy small,
+  html[data-theme='dark'] .dashboard-top-seller-copy span,
+  html[data-theme='dark'] .sales-kpi-card > span,
+  html[data-theme='dark'] .sales-kpi-card > small,
+  html[data-theme='dark'] .sales-chart-empty,
+  html[data-theme='dark'] .recipe-card-description,
+  html[data-theme='dark'] .ingredient-summary-card:not(.active) .ingredient-summary-label,
+  html[data-theme='dark'] .ingredient-summary-card:not(.active) strong,
+  html[data-theme='dark'] .ingredient-category-trigger-label,
+  html[data-theme='dark'] .ingredient-stock-no-minimum,
+  html[data-theme='dark'] .recipe-overview-copy small,
+  html[data-theme='dark'] .recipe-overview-copy > span,
+  html[data-theme='dark'] .table-sub,
+  html[data-theme='dark'] .notification-item p,
+  html[data-theme='dark'] .notification-item-meta {
+    color: #b7aaa0 !important;
+  }
+
+  html[data-theme='dark'] .table-toolbar,
+  html[data-theme='dark'] .app-shell .page-content .table-toolbar,
+  html[data-theme='dark'] .audit-filter-controls,
+  html[data-theme='dark'] thead,
+  html[data-theme='dark'] .report-section-tabs,
+  html[data-theme='dark'] .report-period-tabs,
+  html[data-theme='dark'] .recipe-filter-tabs,
+  html[data-theme='dark'] .recipe-library-toolbar,
+  html[data-theme='dark'] .report-period-toolbar,
+  html[data-theme='dark'] .sales-filter-bar,
+  html[data-theme='dark'] .beanstack-date-range-shell,
+  html[data-theme='dark'] .beanstack-date-range-presets {
+    background-color: #29231e !important;
+    border-color: #40372f !important;
+    color: #e8ded4 !important;
+  }
+
+  html[data-theme='dark'] th {
+    background-color: #29231e !important;
+    border-color: #40372f !important;
+    color: #cbbeb2 !important;
+  }
+
+  html[data-theme='dark'] td,
+  html[data-theme='dark'] .audit-user-copy > strong {
+    border-color: #39312b !important;
+    color: #e8ded4 !important;
+  }
+
+  html[data-theme='dark'] tbody tr:hover,
+  html[data-theme='dark'] .notification-item,
+  html[data-theme='dark'] .dashboard-top-seller,
+  html[data-theme='dark'] .search-box,
+  html[data-theme='dark'] .recipe-library-search-wrap,
+  html[data-theme='dark'] .recipe-library-empty,
+  html[data-theme='dark'] .empty-state {
+    background-color: #29231e !important;
+    border-color: #40372f !important;
+    color: #e8ded4 !important;
+  }
+
+  html[data-theme='dark'] input,
+  html[data-theme='dark'] select,
+  html[data-theme='dark'] textarea,
+  html[data-theme='dark'] .search-box input {
+    background-color: #191613 !important;
+    border-color: #51453a !important;
+    color: #f1e9e1 !important;
+    color-scheme: dark;
+  }
+
+  html[data-theme='dark'] input::placeholder,
+  html[data-theme='dark'] textarea::placeholder {
+    color: #95877b !important;
+    opacity: 1;
+  }
+
+  html[data-theme='dark'] .report-section-tabs [role='tab'],
+  html[data-theme='dark'] .report-period-tabs button,
+  html[data-theme='dark'] .sales-filter-bar .beanstack-date-range-presets button,
+  html[data-theme='dark'] .recipe-filter-tabs button,
+  html[data-theme='dark'] .dashboard-activity-filters button,
+  html[data-theme='dark'] .recipe-category-chips button,
+  html[data-theme='dark'] .stock-chart-type button {
+    background-color: #29231e;
+    border-color: #40372f;
+    color: #d4c8bd;
+  }
+
+  html[data-theme='dark'] .report-section-tabs [role='tab'][aria-selected='true'],
+  html[data-theme='dark'] .report-period-tabs button[aria-pressed='true'],
+  html[data-theme='dark']
+    .sales-filter-bar
+    .beanstack-date-range-presets
+    button[aria-pressed='true'],
+  html[data-theme='dark'] .recipe-filter-tabs button.active,
+  html[data-theme='dark'] .dashboard-activity-filters button.active,
+  html[data-theme='dark'] .recipe-category-chips button.active,
+  html[data-theme='dark'] .stock-chart-type button.active {
+    background: #5b402c !important;
+    border-color: #9c7554 !important;
+    color: #fff7ef !important;
+  }
+
+  html[data-theme='dark'] .stock-chart-type {
+    background: #29231e;
+    border-color: #40372f;
+  }
+
+  html[data-theme='dark'] .report-overview-range {
+    background: #29231e;
+    border-color: #51453a;
+    color: #d7cabe;
+  }
+
+  html[data-theme='dark'] .report-stats .stat-card span,
+  html[data-theme='dark'] .report-stats .stat-card strong,
+  html[data-theme='dark'] .report-stats .stat-card small,
+  html[data-theme='dark'] .recipe-economics > div > span,
+  html[data-theme='dark'] .recipe-economics > p,
+  html[data-theme='dark'] .recipe-card-meta small,
+  html[data-theme='dark'] .report-category-value-legend li,
+  html[data-theme='dark'] .report-category-value-legend .report-category-name,
+  html[data-theme='dark'] .report-category-value-legend strong,
+  html[data-theme='dark'] .report-category-value-legend small {
+    color: #e8ded4 !important;
+  }
+
+  html[data-theme='dark'] .recipe-library-count,
+  html[data-theme='dark'] .recipe-economics {
+    background: #29231e !important;
+    border-color: #40372f !important;
+    color: #d7cabe !important;
+  }
+
+  html[data-theme='dark'] .recipe-economics > div > strong small {
+    color: #b7aaa0 !important;
+  }
+
+  html[data-theme='dark'] .recipe-overview-card.active {
+    background: #342a22 !important;
+    border-color: #9c7554 !important;
+    box-shadow: 0 0 0 2px rgba(211, 167, 124, 0.14) !important;
+  }
+
+  html[data-theme='dark'] .recipe-economics > div > strong:not(.is-negative):not(.is-unavailable),
+  html[data-theme='dark'] .recipe-card-meta strong {
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .ingredient-summary-grid,
+  html[data-theme='dark'] .app-shell .ingredient-summary-card:not(:disabled):not(.active) {
+    background: #29231e !important;
+    border-color: #40372f !important;
+    color: #d7cabe !important;
+  }
+
+  html[data-theme='dark'] .app-shell .ingredient-summary-card:not(.active) strong {
+    background: #40372f !important;
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .ingredient-category-trigger,
+  html[data-theme='dark'] .ingredient-category-popover,
+  html[data-theme='dark'] .ingredient-category-search,
+  html[data-theme='dark'] .audit-date-inputs,
+  html[data-theme='dark'] .ingredient-category-chip:not(.active) {
+    background: #211d19 !important;
+    border-color: #51453a !important;
+    color: #e8ded4 !important;
+  }
+
+  html[data-theme='dark'] .ingredient-category-chip.active {
+    background: #5b402c !important;
+    border-color: #9c7554 !important;
+    color: #fff7ef !important;
+  }
+
+  html[data-theme='dark'] .recipe-card-meta {
+    border-color: #40372f !important;
+  }
+
+  html[data-theme='dark'] .btn:not(.btn-outline) {
+    background: #765338;
+    border-color: #765338;
+    color: #fffaf5;
+  }
+
+  html[data-theme='dark'] .btn-outline,
+  html[data-theme='dark'] .icon-button,
+  html[data-theme='dark'] .topbar-alert-button,
+  html[data-theme='dark'] .section-print-button,
+  html[data-theme='dark'] .theme-toggle {
+    background: #29231e;
+    border-color: #51453a;
+    color: #e7d8ca;
+  }
+
+  html[data-theme='dark'] .btn-outline:hover,
+  html[data-theme='dark'] .icon-button:hover,
+  html[data-theme='dark'] .theme-toggle:hover {
+    background: #3a3028;
+    border-color: #9c7554;
+    color: #fff7ef;
+  }
+
+  html[data-theme='dark'] .theme-toggle {
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    cursor: pointer;
+    transition:
+      background 0.18s ease,
+      border-color 0.18s ease,
+      transform 0.18s ease;
+  }
+
+  html[data-theme='dark'] .theme-toggle svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  html[data-theme='dark'] .theme-toggle:focus-visible {
+    outline: 2px solid #d3a77c;
+    outline-offset: 3px;
+  }
+
+  html[data-theme='dark'] .panel-heading,
+  html[data-theme='dark'] .table-toolbar,
+  html[data-theme='dark'] .admin-dashboard-section-heading,
+  html[data-theme='dark'] hr,
+  html[data-theme='dark'] .dropdown-divider {
+    border-color: #40372f !important;
+  }
+
+  html[data-theme='dark'] .top-user-role,
+  html[data-theme='dark'] .audit-log-section .status-admin,
+  html[data-theme='dark'] .recipe-card-meta,
+  html[data-theme='dark'] .notification-category {
+    background: #342a22 !important;
+    border-color: #51453a !important;
+    color: #d7b99e !important;
+  }
+
+  html[data-theme='dark'] .report-chart-unit select,
+  html[data-theme='dark'] .date-range-popover,
+  html[data-theme='dark'] .date-range-calendar,
+  html[data-theme='dark'] .dropdown-menu,
+  html[data-theme='dark'] .recipe-picker-results,
+  html[data-theme='dark'] .recipe-picker-card,
+  html[data-theme='dark'] .recipe-picker-add {
+    background-color: #211d19 !important;
+    border-color: #51453a !important;
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .dashboard-metric-copy,
+  html[data-theme='dark'] .dashboard-metric-copy > span,
+  html[data-theme='dark'] .dashboard-metric-copy small,
+  html[data-theme='dark'] .dashboard-metric-copy small span,
+  html[data-theme='dark'] .dashboard-activity-list .activity-item-copy small,
+  html[data-theme='dark'] .dashboard-activity-list .activity-item-copy small strong,
+  html[data-theme='dark'] .dashboard-stock-detail small,
+  html[data-theme='dark'] .ingredient-sort-control,
+  html[data-theme='dark'] .sales-filter-range,
+  html[data-theme='dark'] .sales-compact-control,
+  html[data-theme='dark'] .report-period-label,
+  html[data-theme='dark'] .report-chart-unit,
+  html[data-theme='dark'] .audit-filter-controls label,
+  html[data-theme='dark'] .audit-range-heading,
+  html[data-theme='dark'] .audit-date-inputs label,
+  html[data-theme='dark'] .audit-results-summary,
+  html[data-theme='dark'] .recipe-card-category {
+    color: #c4b8ac !important;
+  }
+
+  html[data-theme='dark'] .dashboard-metric-copy strong {
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .recipe-card .is-negative {
+    color: #ef8f86 !important;
+  }
+
+  html[data-theme='dark'] .recipe-card-actions .btn-outline {
+    background: #29231e !important;
+    border-color: #51453a !important;
+    color: #e7d8ca !important;
+  }
+
+  html[data-theme='dark'] .beanstack-date-range-shell .beanstack-date-range-presets button {
+    background-color: #29231e;
+    border-color: #51453a;
+    color: #d7cabe;
+  }
+
+  html[data-theme='dark']
+    .beanstack-date-range-shell
+    .beanstack-date-range-presets
+    button[aria-pressed='true'] {
+    background: #5b402c !important;
+    border-color: #9c7554 !important;
+    color: #fff7ef !important;
+  }
+
+  html[data-theme='dark'] .beanstack-date-range-shell .beanstack-date-range-presets button:hover {
+    background: #3a3028;
+    border-color: #9c7554;
+    color: #fff7ef;
+  }
+
+  html[data-theme='dark'] .app-shell .dashboard-summary-grid .dashboard-metric-icon-value,
+  html[data-theme='dark'] .recipe-overview-icon {
+    background: #3a3028 !important;
+    border-color: #51453a !important;
+    color: #e7c39e !important;
+    box-shadow: none !important;
+  }
+
+  html[data-theme='dark'] .app-shell .dashboard-summary-grid .dashboard-metric-icon-in-stock,
+  html[data-theme='dark'] .recipe-icon-published {
+    background: #263b2d !important;
+    border-color: #3a6045 !important;
+    color: #a8d7b4 !important;
+    box-shadow: none !important;
+  }
+
+  html[data-theme='dark'] .app-shell .dashboard-summary-grid .dashboard-metric-icon-warning,
+  html[data-theme='dark'] .recipe-icon-incomplete {
+    background: #44351f !important;
+    border-color: #66502d !important;
+    color: #f0c974 !important;
+    box-shadow: none !important;
+  }
+
+  html[data-theme='dark'] .app-shell .dashboard-summary-grid .dashboard-metric-icon-danger {
+    background: #482a27 !important;
+    border-color: #70413b !important;
+    color: #f0a09b !important;
+    box-shadow: none !important;
+  }
+
+  html[data-theme='dark'] .dashboard-activity-action.activity-in,
+  html[data-theme='dark']
+    .app-shell
+    .page-content
+    :is(
+      .status-confirmed,
+      .status-available,
+      .status-recorded,
+      .status-published,
+      .sales-status-completed,
+      .ingredient-status-in
+    ) {
+    background: #263b2d !important;
+    border-color: #3a6045 !important;
+    color: #a8d7b4 !important;
+  }
+
+  html[data-theme='dark'] .dashboard-activity-action.activity-out,
+  html[data-theme='dark']
+    .app-shell
+    .page-content
+    :is(
+      .status-cancelled,
+      .status-out-of-stock,
+      .status-insufficient,
+      .ingredient-status-out,
+      .ingredient-status-critical,
+      .recipe-stock-warning.is-unavailable
+    ) {
+    background: #482a27 !important;
+    border-color: #70413b !important;
+    color: #f0a09b !important;
+  }
+
+  html[data-theme='dark'] .dashboard-activity-action.activity-adjustment,
+  html[data-theme='dark']
+    .app-shell
+    .page-content
+    :is(
+      .status-pending,
+      .status-low-stock,
+      .status-incomplete,
+      .ingredient-status-low,
+      .recipe-status.status-incomplete
+    ) {
+    background: #44351f !important;
+    border-color: #66502d !important;
+    color: #f0c974 !important;
+  }
+
+  html[data-theme='dark'] .app-shell .page-content :is(.status-draft, .status-no_recipe) {
+    background: #342a22 !important;
+    border-color: #51453a !important;
+    color: #d7b99e !important;
+  }
+
+  html[data-theme='dark'] .beanstack-date-range-shell {
+    background: #29231e !important;
+    box-shadow: none !important;
+  }
+
+  html[data-theme='dark'] .audit-page-content .audit-custom-range-card {
+    background: #211d19 !important;
+    border-color: #40372f !important;
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .report-page-content .report-custom-range-card {
+    background: #211d19 !important;
+    border-color: #40372f !important;
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .audit-page-content .audit-custom-range-heading {
+    background: #29231e !important;
+    border-color: #40372f !important;
+  }
+
+  html[data-theme='dark']
+    .report-page-content
+    .report-custom-range-card
+    .audit-custom-range-heading {
+    background: #29231e !important;
+    border-color: #40372f !important;
+  }
+
+  html[data-theme='dark'] .audit-page-content .audit-custom-range-heading h2 {
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .audit-page-content .audit-custom-range-heading p,
+  html[data-theme='dark'] .audit-page-content .audit-custom-range-fields label {
+    color: #c4b8ac !important;
+  }
+
+  html[data-theme='dark']
+    .report-page-content
+    .report-custom-range-card
+    .audit-custom-range-heading
+    h2 {
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark']
+    .report-page-content
+    .report-custom-range-card
+    .audit-custom-range-heading
+    p,
+  html[data-theme='dark'] .report-page-content .report-custom-range-fields label {
+    color: #c4b8ac !important;
+  }
+
+  html[data-theme='dark']
+    .audit-page-content
+    .audit-filter-controls
+    .audit-custom-range-fields
+    input[type='date'] {
+    background: #191613 !important;
+    border-color: #51453a !important;
+    color: #f1e9e1 !important;
+    color-scheme: dark;
+  }
+
+  html[data-theme='dark'] .report-page-content .report-custom-range-fields input[type='date'] {
+    background: #191613 !important;
+    border-color: #51453a !important;
+    color: #f1e9e1 !important;
+    color-scheme: dark;
+  }
+
+  html[data-theme='dark'] .audit-page-content .audit-custom-range-error {
+    color: #f0a09b !important;
+  }
+
+  html[data-theme='dark']
+    .report-page-content
+    .report-custom-range-modal
+    .audit-custom-range-error {
+    color: #f0a09b !important;
+  }
+
+  html[data-theme='dark'] .recipe-more-menu {
+    background: #211d19 !important;
+    border-color: #51453a !important;
+  }
+
+  html[data-theme='dark'] .recipe-more-menu button {
+    color: #e8ded4 !important;
+  }
+
+  html[data-theme='dark'] .recipe-more-menu button:hover,
+  html[data-theme='dark'] .recipe-more-menu button:focus-visible {
+    background: #342a22 !important;
+  }
+
+  html[data-theme='dark'] .recipe-more-menu .recipe-more-danger {
+    color: #f0a09b !important;
+  }
+
+  html[data-theme='dark'] .audit-page-content .audit-log-table .audit-action-success {
+    background: #263b2d !important;
+    border-color: #3a6045 !important;
+    color: #a8d7b4 !important;
+  }
+
+  html[data-theme='dark'] .audit-page-content .audit-log-table .audit-action-update {
+    background: #263449 !important;
+    border-color: #3b5270 !important;
+    color: #a9c7ef !important;
+  }
+
+  html[data-theme='dark'] .audit-page-content .audit-log-table .audit-action-warning {
+    background: #44351f !important;
+    border-color: #66502d !important;
+    color: #f0c974 !important;
+  }
+
+  html[data-theme='dark'] .audit-page-content .audit-log-table .audit-action-danger {
+    background: #482a27 !important;
+    border-color: #70413b !important;
+    color: #f0a09b !important;
+  }
+
+  html[data-theme='dark'] .audit-page-content .audit-log-table .audit-action-neutral {
+    background: #342a22 !important;
+    border-color: #51453a !important;
+    color: #d7b99e !important;
+  }
+
+  html[data-theme='dark'] .audit-user-role-admin {
+    background: #482a27 !important;
+    border-color: #70413b !important;
+    color: #f0a09b !important;
+  }
+
+  html[data-theme='dark'] .pos-menu,
+  html[data-theme='dark'] .pos-cart,
+  html[data-theme='dark'] .order-history-panel,
+  html[data-theme='dark'] .order-selected-detail-card,
+  html[data-theme='dark'] .order-modal-card {
+    background: #211d19 !important;
+    border-color: #40372f !important;
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .pos-menu,
+  html[data-theme='dark'] .order-history-panel > .panel-heading,
+  html[data-theme='dark'] .order-selected-detail-card > .panel-heading,
+  html[data-theme='dark'] .order-modal-backdrop[id^='orderDetailsModal-'] .order-modal-heading {
+    background: #211d19 !important;
+  }
+
+  html[data-theme='dark'] .pos-recipe-card,
+  html[data-theme='dark'] .order-history-filters,
+  html[data-theme='dark'] .order-history-scroll,
+  html[data-theme='dark'] .order-history-scroll table,
+  html[data-theme='dark'] .pos-payment-panel,
+  html[data-theme='dark'] .order-payment-summary {
+    background: #29231e !important;
+    border-color: #40372f !important;
+    color: #e8ded4 !important;
+  }
+
+  html[data-theme='dark'] .pos-recipe-card.is-added,
+  html[data-theme='dark'] .pos-cart-grand-total {
+    background: #342a22 !important;
+    border-color: #9c7554 !important;
+  }
+
+  html[data-theme='dark'] .pos-search,
+  html[data-theme='dark'] .pos-cart-quantity,
+  html[data-theme='dark'] .order-history-filters input,
+  html[data-theme='dark'] .order-history-filters select,
+  html[data-theme='dark'] .pos-payment-panel input,
+  html[data-theme='dark'] .order-cash-input input {
+    background: #191613 !important;
+    border-color: #51453a !important;
+    color: #f1e9e1 !important;
+    color-scheme: dark;
+  }
+
+  html[data-theme='dark'] .pos-category-tabs button,
+  html[data-theme='dark'] .orders-view-tabs {
+    background: #29231e !important;
+    border-color: #40372f !important;
+    color: #d7cabe !important;
+  }
+
+  html[data-theme='dark'] .pos-category-tabs button.active,
+  html[data-theme='dark'] .orders-view-tabs button.active {
+    background: #5b402c !important;
+    border-color: #9c7554 !important;
+    color: #fff7ef !important;
+  }
+
+  html[data-theme='dark'] .pos-recipe-copy strong,
+  html[data-theme='dark'] .pos-recipe-price,
+  html[data-theme='dark'] .pos-cart-money-row strong,
+  html[data-theme='dark'] .pos-cart-grand-total,
+  html[data-theme='dark'] .pos-cart-grand-total strong,
+  html[data-theme='dark'] .order-history-panel > .panel-heading h2,
+  html[data-theme='dark'] .order-selected-detail-card > .panel-heading h2,
+  html[data-theme='dark'] .order-history-item-summary {
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .pos-section-heading p,
+  html[data-theme='dark'] .pos-recipe-category,
+  html[data-theme='dark'] .pos-recipe-availability,
+  html[data-theme='dark'] .pos-keyboard-hint,
+  html[data-theme='dark'] .pos-cart-item-copy span,
+  html[data-theme='dark'] .pos-cart-money-row,
+  html[data-theme='dark'] .order-history-panel > .panel-heading p,
+  html[data-theme='dark'] .order-modal-heading p,
+  html[data-theme='dark'] .order-history-filters > label,
+  html[data-theme='dark'] .pos-payment-panel label,
+  html[data-theme='dark'] .pos-change-display,
+  html[data-theme='dark'] .checkout-summary-line small,
+  html[data-theme='dark'] .checkout-payment-summary dt,
+  html[data-theme='dark'] .order-payment-summary,
+  html[data-theme='dark'] .order-history-result-count,
+  html[data-theme='dark'] .order-history-scroll td small {
+    color: #c4b8ac !important;
+  }
+
+  html[data-theme='dark'] .pos-recipe-availability.is-available,
+  html[data-theme='dark'] .pos-stock-status.is-available,
+  html[data-theme='dark'] .pos-change-display strong {
+    color: #a8d7b4 !important;
+  }
+
+  html[data-theme='dark'] .pos-recipe-availability.is-low,
+  html[data-theme='dark'] .pos-stock-status.is-low {
+    color: #f0c974 !important;
+  }
+
+  html[data-theme='dark'] .pos-recipe-availability.is-out,
+  html[data-theme='dark'] .pos-stock-status.is-out,
+  html[data-theme='dark'] .pos-stock-status.is-insufficient,
+  html[data-theme='dark'] .pos-payment-error,
+  html[data-theme='dark'] .pos-cart-error {
+    color: #f0a09b !important;
+  }
+
+  html[data-theme='dark'] .pos-cart-line-total,
+  html[data-theme='dark'] .pos-payment-panel h3,
+  html[data-theme='dark'] .checkout-summary-line strong,
+  html[data-theme='dark'] .checkout-confirm-total,
+  html[data-theme='dark'] .checkout-confirm-total strong,
+  html[data-theme='dark'] .checkout-payment-summary dd,
+  html[data-theme='dark'] .order-payment-summary strong,
+  html[data-theme='dark'] .order-modal-heading h2 {
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .pos-keyboard-hint kbd {
+    background: #29231e !important;
+    border-color: #51453a !important;
+    color: #e8ded4 !important;
+  }
+
+  html[data-theme='dark'] .audit-detail-card {
+    border-color: #40372f !important;
+    background: #211d19 !important;
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .audit-detail-header,
+  html[data-theme='dark'] .audit-detail-footer {
+    border-color: #40372f !important;
+  }
+
+  html[data-theme='dark'] .audit-detail-header h1,
+  html[data-theme='dark'] .audit-detail-content .audit-event-description,
+  html[data-theme='dark'] .audit-change-value {
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .audit-detail-content .audit-event-meta,
+  html[data-theme='dark'] .audit-change-panel-heading,
+  html[data-theme='dark'] .audit-change-label {
+    color: #b7aaa0 !important;
+  }
+
+  html[data-theme='dark'] .audit-change-panel {
+    border-color: #40372f !important;
+    background: #29231e !important;
+  }
+
+  html[data-theme='dark'] .audit-change-item {
+    border-color: #40372f !important;
+  }
+
+  html[data-theme='dark'] .audit-change-item.is-changed .audit-change-label {
+    color: #f0847d !important;
+  }
+
+  html[data-theme='dark'] .audit-delete-confirm-card {
+    border-color: #40372f !important;
+    background: #211d19 !important;
+  }
+
+  html[data-theme='dark'] .audit-delete-confirm-header h1 {
+    color: #f1e9e1 !important;
+  }
+
+  html[data-theme='dark'] .audit-delete-confirm-card > p {
+    color: #c4b8ac !important;
+  }
+}

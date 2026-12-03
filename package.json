@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "format:assets": "prettier --write \"assets/js/**/*.js\" \"assets/css/**/*.css\" database/beanstack.sql",
+    "format:check:assets": "prettier --check \"assets/js/**/*.js\" \"assets/css/**/*.css\" database/beanstack.sql"
+  },
+  "devDependencies": {
+    "prettier": "3.10.1",
+    "prettier-plugin-sql": "0.20.0"
+  }
+}

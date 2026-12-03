@@ -1,0 +1,18 @@
+{
+  "plugins": ["prettier-plugin-sql"],
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
+  "singleQuote": true,
+  "trailingComma": "all",
+  "overrides": [
+    {
+      "files": ["*.sql"],
+      "options": {
+        "parser": "sql",
+        "language": "mysql",
+        "keywordCase": "upper"
+      }
+    }
+  ]
+}

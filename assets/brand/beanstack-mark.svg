@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">BeanStack coffee cup and bean</title>
+  <rect width="48" height="48" rx="14" fill="#F8F3EC"/>
+  <path d="M16 12c0-2.2 1.8-4 4-4m6 4c0-2.2 1.8-4 4-4" fill="none" stroke="#A97753" stroke-linecap="round" stroke-width="2.4"/>
+  <path d="M10 19h25l-2.7 16a4 4 0 0 1-4 3.3h-11a4 4 0 0 1-4-3.3L10 19Z" fill="#4A2E24"/>
+  <path d="M35 22h2.5a5 5 0 0 1 0 10H34" fill="none" stroke="#4A2E24" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M20 24c-2.5 2-2.7 5.2-.5 7.3 2.3 2.2 5.7 1.7 8-.5 2.4-2.3 2.4-5.3.2-7.1-2.1-1.8-5.2-1.4-7.7.3Z" fill="#E9DED2"/>
+  <path d="M22 31c.4-2.1 1.7-4.4 3.7-6.2" fill="none" stroke="#6B4A3A" stroke-linecap="round" stroke-width="1.5"/>
+  <path d="M12 41h24" fill="none" stroke="#A97753" stroke-linecap="round" stroke-width="2.5"/>
+</svg>
