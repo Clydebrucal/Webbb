@@ -1,0 +1,153 @@
+body .app-shell select:not([multiple]):not([size]) {
+  appearance: none;
+  -webkit-appearance: none;
+  min-width: 0;
+  padding-right: 36px;
+  border: 1px solid #d8c5b3;
+  border-radius: 9px;
+  background-color: #fffaf5;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%2370482f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-position: right 12px center;
+  background-repeat: no-repeat;
+  background-size: 12px 8px;
+  color: #4b3024;
+  color-scheme: light;
+  cursor: pointer;
+  transition: border-color .18s ease, box-shadow .18s ease, background-color .18s ease;
+}
+
+body .app-shell select.form-select:not([multiple]):not([size]) {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%2370482f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-position: right 12px center;
+  background-size: 12px 8px;
+}
+
+body .app-shell select:not([multiple]):not([size]):hover {
+  border-color: #a98261;
+}
+
+body .app-shell select:not([multiple]):not([size]):focus-visible,
+body .app-shell select:not([multiple]):not([size])[aria-expanded="true"] {
+  border-color: #8b5e3c;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(139, 94, 60, .16);
+}
+
+body .app-shell select.form-select:not([multiple]):not([size])[aria-expanded="true"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 7 5-5 5 5' fill='none' stroke='%2370482f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+body .app-shell select:not([multiple]):not([size])[aria-expanded="true"] {
+  background-color: #fffdf9;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 7 5-5 5 5' fill='none' stroke='%2370482f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+body .app-shell select:not([multiple]):not([size]):disabled {
+  background-color: #f3ede6;
+  color: #82766c;
+  cursor: not-allowed;
+}
+
+.beanstack-select-menu {
+  position: fixed;
+  z-index: 30000;
+  box-sizing: border-box;
+  max-height: min(280px, calc(100vh - 24px));
+  overflow: auto;
+  padding: 5px;
+  border: 1px solid #d8c5b3;
+  border-radius: 12px;
+  background: #fffdf9;
+  color: #38271b;
+  box-shadow: 0 14px 32px rgba(53, 33, 22, .2), 0 3px 8px rgba(53, 33, 22, .08);
+  opacity: 0;
+  transform: translateY(-5px) scale(.985);
+  transform-origin: top center;
+  transition: opacity .16s ease, transform .16s ease;
+  scrollbar-color: #c4a78d #f5eee6;
+  scrollbar-width: thin;
+}
+
+.beanstack-select-menu.is-open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.beanstack-select-menu[hidden] {
+  display: none;
+}
+
+.beanstack-select-option {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 8px 11px;
+  border-radius: 8px;
+  color: #574333;
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  transition: background-color .12s ease, color .12s ease, transform .12s ease;
+}
+
+.beanstack-select-option:hover,
+.beanstack-select-option.is-active {
+  background: #f2e7db;
+  color: #4b3024;
+}
+
+.beanstack-select-option.is-selected {
+  background: #6f4e37;
+  color: #fffaf5;
+  font-weight: 650;
+}
+
+.beanstack-select-option.is-selected:hover,
+.beanstack-select-option.is-selected.is-active {
+  background: #5b3b28;
+  color: #fffaf5;
+}
+
+.beanstack-select-option:active {
+  transform: scale(.99);
+}
+
+.beanstack-select-option[aria-disabled="true"] {
+  color: #a99a8c;
+  cursor: not-allowed;
+}
+
+.beanstack-select-option[aria-disabled="true"]:hover,
+.beanstack-select-option[aria-disabled="true"].is-active {
+  background: transparent;
+  color: #a99a8c;
+}
+
+.beanstack-select-group {
+  padding: 9px 11px 4px;
+  color: #9a7656;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.beanstack-select-group + .beanstack-select-option {
+  margin-top: 2px;
+}
+
+.beanstack-select-option.is-empty {
+  padding: 10px 11px;
+  color: #82766c;
+  cursor: default;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body .app-shell select:not([multiple]):not([size]),
+  .beanstack-select-menu,
+  .beanstack-select-option {
+    transition: none;
+  }
+}
